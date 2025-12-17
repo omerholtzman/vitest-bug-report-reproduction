@@ -1,0 +1,19 @@
+{
+	"name": "simple",
+	"version": "1.0.0",
+	"type": "module",
+	"description": "tests for reproduction",
+	"scripts": {
+		"typecheck": "tsc --noEmit",
+		"build": "tsc",
+		"test": "vitest"
+	},
+	"author": "Omer Holtzman",
+	"packageManager": "pnpm@10.7.1",
+	"dependencies": {},
+	"devDependencies": {
+		"@repo/typescript-config": "workspace:*",
+		"typescript": "catalog:",
+		"vitest": "catalog:"
+	}
+}
